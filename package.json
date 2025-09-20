@@ -1,0 +1,32 @@
+{
+    "name": "nada-crochet-store",
+    "version": "1.0.0",
+    "description": "Nada Crochet Store - Full Stack E-commerce Website",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "nodemon src/index.js",
+        "build": "echo 'Build completed'",
+        "netlify": "netlify deploy --prod",
+        "railway": "railway deploy"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.2",
+        "express": "^4.18.2",
+        "express-session": "^1.17.3",
+        "body-parser": "^1.20.2",
+        "morgan": "^1.10.0",
+        "cors": "^2.8.5",
+        "ejs": "^3.1.9",
+        "sqlite3": "^5.1.6",
+        "nodemailer": "^6.9.7",
+        "whatsapp-web.js": "^1.23.0",
+        "qrcode-terminal": "^0.12.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.2"
+    },
+    "keywords": ["ecommerce", "crochet", "store", "nodejs", "express"],
+    "author": "Nada Crochet Store",
+    "license": "MIT"
+}
